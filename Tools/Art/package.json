@@ -1,0 +1,7 @@
+{
+  "name":"porchlight-workshop",
+  "private":true,
+  "type":"module",
+  "scripts":{"bake":"node bake.mjs"},
+  "devDependencies":{"three":"0.188.0"}
+}
